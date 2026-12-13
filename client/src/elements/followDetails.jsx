@@ -54,7 +54,7 @@ const FollowDetails = () => {
         >
           <div className="flex items-center">
             <img
-              src={user.profilePic || "/default-avatar.png"}
+              src={user.profilePic || 'https://photosnow.org/wp-content/uploads/2024/04/no-dp-mood-off_9.jpg'}
               alt={user.username}
               className="w-10 h-10 rounded-full mr-4"
             />
